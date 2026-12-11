@@ -1,0 +1,80 @@
+{
+  "type": "record",
+  "name": "WarehouseEvent",
+  "namespace": "warehouse",
+  "fields": [
+    {
+      "name": "event_id",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "event_type",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "timestamp",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "product_id",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "zone_id",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "to_zone_id",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "order_id",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "quantity",
+      "type": "long",
+      "default": 0
+    },
+    {
+      "name": "items",
+      "type": {
+        "type": "array",
+        "items": {
+          "type": "record",
+          "name": "Item",
+          "fields": [
+            {
+              "name": "product_id",
+              "type": "string"
+            },
+            {
+              "name": "zone_id",
+              "type": "string"
+            },
+            {
+              "name": "quantity",
+              "type": "long"
+            }
+          ]
+        }
+      },
+      "default": []
+    },
+    {
+      "name": "supplier_id",
+      "type": [
+        "null",
+        "string"
+      ],
+      "default": null
+    }
+  ]
+}
